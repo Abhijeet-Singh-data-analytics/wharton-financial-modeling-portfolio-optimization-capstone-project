@@ -204,11 +204,11 @@ The formulas were filled down using Excel AutoFill for each stock and the DJI wo
 
 **Daily return formula**
 
-\[
-R_t = \frac{P_t-P_{t-1}}{P_{t-1}}
-\]
+```math
+R_t = \frac{P_t - P_{t-1}}{P_{t-1}}
+```
 
-Where `P_t` is the current day's price and `P_(t-1)` is the previous trading day's price.
+Where $P_t$ is the current day's price and $P_{t-1}$ is the previous trading day's price.
 
 <a name="step-2--summary-statistics"></a>
 ### Step 2 — Summary Statistics
