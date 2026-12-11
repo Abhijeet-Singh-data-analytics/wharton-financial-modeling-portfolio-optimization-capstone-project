@@ -564,6 +564,20 @@ For recalculation or modification, use a desktop version of Microsoft Excel with
 
 ---
 
+
+<a name="author"></a>
+## 👤 Author
+
+**Abhijeet Singh**
+
+Financial Modeling | Portfolio Optimization | Regression Analysis | CAPM | Microsoft Excel | Excel Solver | PowerPoint | Data Analysis Toolkit | Risk Analysis
+
+- **GitHub Profile:** [Abhijeet Singh](https://github.com/abhijit-singh-95628)
+- **Wharton Financial Modeling Capstone Repository:** [View Project Repository](https://github.com/abhijit-singh-95628/wharton-financial-modeling-portfolio-optimization-capstone-project)
+
+---
+
+
 <a name="conclusion"></a>
 ## ✅ Conclusion
 
