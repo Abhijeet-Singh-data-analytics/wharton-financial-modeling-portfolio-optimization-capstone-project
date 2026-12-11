@@ -276,9 +276,9 @@ Solver minimized the portfolio variance with the two stock weights as changing c
 
 The project used Excel formulas to calculate portfolio mean return, variance, standard deviation, and Sharpe Ratio. Excel Solver then maximized the Sharpe Ratio using the two portfolio weights as changing cells, with the total allocation constrained to 100%. The risk-free rate was assumed to be zero for this calculation.
 
-\[
+```math
 \text{Sharpe Ratio} = \frac{\text{Portfolio Mean Return}}{\text{Portfolio Standard Deviation}}
-\]
+```
 
 **Optimized Tangency Portfolio results:**
 
