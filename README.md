@@ -335,9 +335,9 @@ The project used the regression output to interpret:
 - **Beta (X Variable 1):** The stock's sensitivity to market returns.
 - **R-squared:** The proportion of variation in stock returns explained by the DJI return series.
 
-\[
+```math
 R_i = \alpha + \beta R_m + \epsilon
-\]
+```
 
 **CAPM results recorded in the report**
 
