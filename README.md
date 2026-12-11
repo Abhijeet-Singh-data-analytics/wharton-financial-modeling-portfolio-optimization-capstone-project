@@ -236,17 +236,23 @@ The workbook tested MSFT/WFC combinations in 5-percentage-point intervals, from 
 
 **Two-asset portfolio formulas**
 
-\[
-R_p = w_1R_1+w_2R_2
-\]
+**1. Portfolio Return**
 
-\[
-\sigma_p^2 = w_1^2\sigma_1^2+w_2^2\sigma_2^2+2w_1w_2\operatorname{Cov}(R_1,R_2)
-\]
+```math
+R_p = w_1R_1 + w_2R_2
+```
 
-\[
+**2. Portfolio Variance**
+
+```math
+\sigma_p^2 = w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1w_2\operatorname{Cov}(R_1,R_2)
+```
+
+**3. Portfolio Standard Deviation**
+
+```math
 \sigma_p = \sqrt{\sigma_p^2}
-\]
+```
 
 The initial 5% interval comparison indicated an approximate minimum-variance allocation of 55% MSFT and 45% WFC. Excel Solver was then used to refine the weights.
 
