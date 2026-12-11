@@ -245,8 +245,10 @@ R_p = w_1R_1 + w_2R_2
 **2. Portfolio Variance**
 
 ```math
-\sigma_p^2 = w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1w_2\operatorname{Cov}(R_1,R_2)
+\sigma_p^2 = w_1^2\sigma_1^2 + w_2^2\sigma_2^2 + 2w_1w_2\sigma_{12}
 ```
+
+Where σ₁₂ represents the covariance between the returns of the two assets.
 
 **3. Portfolio Standard Deviation**
 
