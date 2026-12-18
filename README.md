@@ -564,16 +564,15 @@ For recalculation or modification, use a desktop version of Microsoft Excel with
 
 ---
 
-
 <a name="author"></a>
-## 👤 Author
+## 👤 Author & Contact
 
 **Abhijeet Singh**
 
-Financial Modeling | Portfolio Optimization | Regression Analysis | CAPM | Microsoft Excel | Excel Solver | PowerPoint | Data Analysis Toolkit | Risk Analysis
+Financial Modeling | Portfolio Optimization | Regression Analysis | CAPM | Microsoft Excel | Excel Solver | PowerPoint | Data Analysis ToolPak | Risk Analysis
 
-- **GitHub Profile:** [Abhijeet Singh](https://github.com/abhijit-singh-95628)
-- **Wharton Financial Modeling Capstone Repository:** [View Project Repository](https://github.com/abhijit-singh-95628/wharton-financial-modeling-portfolio-optimization-capstone-project)
+- **Professional Portfolio:** [View Portfolio](https://overjoyed-rifle-e18.notion.site/Professional-PORTFOLIO-98290254d3fb83668b1f0131ebc430a1?pvs=74)
+- **Email:** [abhijeetsingh7564256@gmail.com](mailto:abhijeetsingh7564256@gmail.com)
 
 ---
 
