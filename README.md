@@ -10,7 +10,18 @@ A hands-on financial modeling project completed primarily in **Microsoft Excel**
 
 > **Primary objective:** Use historical market data and Excel-based financial models to evaluate security-level risk and return, construct efficient portfolios, optimize asset allocations, measure market sensitivity through CAPM, and assess the diversification benefits of a $5 million bond-and-equity portfolio compared with a single-stock investment in AAPL.
 
-> **Recruiter access note:** The repository screenshot shows that this GitHub repository is currently **Private**. The relative links in this README will open the files for users who have repository access. To let recruiters open the workbooks and datasets without an invitation, the repository must be made public (after checking any sharing restrictions); otherwise, recruiters must be invited as collaborators.
+
+---
+
+<a name="project-work-completion"></a>
+## 📅 Project Work & Completion Timeline
+
+- **Project Execution & Completion:** September – October 2026
+- **Work Completed:** Developed and completed Excel-based financial modelling and portfolio optimization exercises using historical stock data and Microsoft Excel workbooks. Performed return and risk analysis, calculated statistical measures, constructed covariance matrices, applied CAPM regression, developed Efficient Frontier models and used Excel Solver for minimum-variance, tangency and bond-equity portfolio optimization.
+- **GitHub Publication:** September – October 2026. Organized and uploaded completed Excel workbooks, financial calculations, supporting datasets, modelling outputs and project documentation to this repository.
+
+> **Historical Data Period:** 2010–2016 for the stock-market analysis. This is separate from the project work and completion period.
+
 
 ---
 
